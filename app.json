@@ -30,6 +30,9 @@
       ],
       "expo-font"
     ],
+    "experiments": {
+      "baseUrl": "/fitlife-app"
+    },
     "web": {
       "favicon": "./assets/favicon.png"
     }
